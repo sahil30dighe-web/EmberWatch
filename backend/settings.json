@@ -1,0 +1,8 @@
+{
+  "camera_url": "http://192.168.29.24:8080/video",
+  "confidence_threshold": 0.15,
+  "auto_suppression": false,
+  "alert_notifications": true,
+  "predict_every": 2,
+  "emergency_stop": false
+}

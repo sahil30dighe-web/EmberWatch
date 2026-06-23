@@ -1,0 +1,38 @@
+# Python - Backend
+backend/venv/
+backend/fire/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/routes/__pycache__/
+backend/app/services/__pycache__/
+backend/app/utils/__pycache__/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+*.egg-info/
+
+# Model weights (optional - large files)
+backend/model/*.pt
+
+# Frontend - Node modules
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+
+# Environment variables (sensitive info)
+.env
+.env.local
+.env.production
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
