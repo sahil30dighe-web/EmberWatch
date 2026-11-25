@@ -1,0 +1,26 @@
+.git
+.gitignore
+
+backend/venv
+backend/fire
+backend/__pycache__
+backend/app/**/__pycache__
+**/__pycache__
+**/*.pyc
+**/*.pyo
+
+frontend/node_modules
+frontend/dist
+frontend/build
+
+.env
+.env.local
+.env.production
+
+*.log
+.vscode
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+.venv
